@@ -50,14 +50,6 @@ Full-stack AI platform guiding users through complaint drafting, evidence analys
 **Tech:** Next.js · TypeScript · Tailwind CSS · FastAPI · PostgreSQL · SQLAlchemy · Groq API · Tesseract OCR
 🔗 [GitHub Repo](https://github.com/Rohidhs)
 
-### 🧠 From Siri to SmartyPants — AI Personal Assistant
-Custom voice-driven AI assistant with features like weather updates, Wikipedia search, and reminders.
-🔗 [GitHub Repo](https://github.com/Rohidhs/From-Siri-to-SmartyPants)
-
-### 💸 FinScope — Java-Based Personal Budget Tracker
-Console application built during campus recruitment training to help users track and analyze expenses.
-🔗 [GitHub Repo](https://github.com/Rohidhs/FinScope)
-
 ---
 
 ## 🛠️ Tech Stack
@@ -92,19 +84,6 @@ Console application built during campus recruitment training to help users track
 - 💼 Python Developer Internship — Main Flow Services & Technologies Pvt. Ltd.
 - 💼 Python Development Internship — Octanet Services Pvt. Ltd.
 - 💻 **150+ LeetCode problems** solved across arrays, graphs, DP, and system design
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rohidhs&show_icons=true&theme=radical&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohidhs&layout=compact&theme=radical&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rohidhs&theme=radical&hide_border=true" />
-</p>
 
 ---
 
