@@ -31,7 +31,9 @@ I'm currently looking to join a **product-driven engineering team** where I can 
 ## 🎓 Education
 
 **Bachelor of Engineering in Computer Science**
+
 Paavai College of Engineering | Nov 2022 – May 2026
+
 CGPA: **8.12**
 
 ---
