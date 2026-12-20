@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Rohidh Sakthivel 👋</h1>
-<h3 align="center">AI/ML Engineer | Full-Stack Developer | CS Graduate (B.E. 2026)</h3>
+<h3 align="center">AI/ML Engineer | Full-Stack Developer | CS Graduate (B.E. 2026) · Based in Dubai, UAE</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Building+AI+systems+that+solve+real+problems;Presented+research+at+IEEE+ICAISS-2026;RAG+%7C+LLMs+%7C+GNN+%7C+DQN+%7C+Multi-Agent+Systems;Turning+ideas+into+deployed+products" alt="Typing SVG" />
@@ -23,7 +23,7 @@
 
 I'm a Computer Science graduate (B.E., 2026) passionate about building AI systems that solve real-world problems. I presented my research on a **Self-Healing Cybersecurity System** at the **IEEE ICAISS-2026 International Conference**, and I consistently take end-to-end ownership of projects, from ideation to deployment.
 
-I'm looking to join a **product-driven engineering team** where I can contribute from day one and grow through challenging, high-impact work.
+Based in Dubai, UAE, I'm looking to join a **product-driven engineering team** as an **AI/ML Engineer, GenAI Engineer, or Full-Stack Developer** where I can contribute from day one and grow through challenging, high-impact work.
 
 - 🌐 Portfolio: [rohidh-dev.netlify.app](https://rohidh-dev.netlify.app)
 - 🔭 Building AI-powered products at the intersection of **GenAI, RAG, and full-stack engineering**
@@ -45,18 +45,39 @@ CGPA: **8.12**
 ## 🚀 Featured Projects
 
 ### 🛡️ Adaptive NeuroDefense: AI-Powered Cybersecurity Dashboard
-Real-time threat detection system leveraging **GNN + DQN** to classify DoS, malware, phishing, and zero-day attacks with **98.1% accuracy** across multi-vector network traffic. Built an automated incident response pipeline using **Kafka** for IP blocking and traffic throttling, reducing mean threat containment time to **~45ms**. Includes a unified interactive dashboard for live network telemetry and attack visualization.
+Real-time threat detection system leveraging **GNN + DQN** to classify DoS, malware, phishing, and zero-day attacks with **98.1% (simulated-data benchmark) accuracy** across multi-vector network traffic. Built an automated incident response pipeline using **Kafka** for IP blocking and traffic throttling, reducing mean threat containment time to **~45ms (simulated-data benchmark)**. Includes a unified interactive dashboard for live network telemetry and attack visualization.
 
 **Tech:** Python · Streamlit · PyTorch · TensorFlow · Kafka · Scikit-learn · Plotly
-🔗 [GitHub Repo](https://github.com/Rohidhs/REPLACE-WITH-REPO-NAME)
+🔗 [GitHub Repo](https://github.com/Rohidhs/Adaptive-Neurodefense)
 
 ### ⚖️ LegalCase AI: AI-Powered Legal Case Assistant
 Full-stack AI platform guiding users through complaint drafting, evidence analysis, and case organization using a **multi-agent architecture** (intake, classification, evidence, and drafting agents). Implemented an **OCR pipeline** for PDFs, DOCX, and images with auto-generated evidence checklists, plus JWT-based auth, a versioned draft system, an admin analytics panel, and a free-tier LLM abstraction layer, backed by **45 automated tests**.
 
 **Tech:** Next.js · TypeScript · Tailwind CSS · FastAPI · PostgreSQL · SQLAlchemy · Groq API · Tesseract OCR
-🔗 [GitHub Repo](https://github.com/Rohidhs/REPLACE-WITH-REPO-NAME)
+🔗 [GitHub Repo](https://github.com/Rohidhs/legalcase-ai)
 
 ---
+
+### 🤖 AI Code Review Bot
+LLM-powered GitHub pull-request reviewer with inline comments and security checks, shipped with tests, Docker, and GitHub Actions.
+
+**Tech:** Python · GitHub Actions · Docker
+
+🔗 [GitHub Repo](https://github.com/Rohidhs/ai-code-review-bot)
+
+### 📄 Doc QA Agent
+RAG-powered document Q&A agent that answers questions over uploaded documents with source-grounded responses.
+
+**Tech:** LangChain · FAISS · Groq · Streamlit
+
+🔗 [Live Demo](https://huggingface.co/spaces/Rohidhs/doc-qa-agent) · [GitHub Repo](https://github.com/Rohidhs/doc-qa-agent)
+
+### 🛎️ ServeEasy
+AI service-booking platform connecting customers with verified technicians for home-service appointments.
+
+**Tech:** JavaScript · Express · Firebase
+
+🔗 [GitHub Repo](https://github.com/Rohidhs/ServeEasy)
 
 ## 🛠️ Tech Stack
 
