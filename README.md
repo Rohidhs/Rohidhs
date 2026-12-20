@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://rohidh-dev.netlify.app"><img src="https://img.shields.io/badge/Portfolio-rohidh--dev.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" /></a>
+  <a href="https://rohidhs.github.io/"><img src="https://img.shields.io/badge/Portfolio-rohidhs.github.io-00C7B7?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://linkedin.com/in/rohidh-sakthivel"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:rohidhsakthivel277@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://leetcode.com/u/ROHIDH_SAKTHIVEL/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
@@ -25,7 +25,7 @@ I'm a Computer Science graduate (B.E., 2026) passionate about building AI system
 
 Based in Dubai, UAE, I'm looking to join a **product-driven engineering team** as an **AI/ML Engineer, GenAI Engineer, or Full-Stack Developer** where I can contribute from day one and grow through challenging, high-impact work.
 
-- 🌐 Portfolio: [rohidh-dev.netlify.app](https://rohidh-dev.netlify.app)
+- 🌐 Portfolio: [rohidhs.github.io](https://rohidhs.github.io/)
 - 🔭 Building AI-powered products at the intersection of **GenAI, RAG, and full-stack engineering**
 - 🌱 Deepening my expertise in **LLMs, Multi-Agent Systems, and Graph Neural Networks**
 - 🎤 Mentored **200+ students** on conversational AI fundamentals: architecture, intent classification, and real-world chatbot deployment
@@ -126,7 +126,7 @@ AI service-booking platform connecting customers with verified technicians for h
 ## 📬 Let's Connect
 
 <p align="center">
-  <a href="https://rohidh-dev.netlify.app"><img src="https://img.shields.io/badge/Portfolio-rohidh--dev.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" /></a>
+  <a href="https://rohidhs.github.io/"><img src="https://img.shields.io/badge/Portfolio-rohidhs.github.io-00C7B7?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://github.com/Rohidhs" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://linkedin.com/in/rohidh-sakthivel" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:rohidhsakthivel277@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
