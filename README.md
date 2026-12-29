@@ -54,9 +54,7 @@ Real-time threat detection system leveraging **GNN + DQN** to classify DoS, malw
 Full-stack AI platform guiding users through complaint drafting, evidence analysis, and case organization using a **multi-agent architecture** (intake, classification, evidence, and drafting agents). Implemented an **OCR pipeline** for PDFs, DOCX, and images with auto-generated evidence checklists, plus JWT-based auth, a versioned draft system, an admin analytics panel, and a free-tier LLM abstraction layer, backed by **45 automated tests**.
 
 **Tech:** Next.js · TypeScript · Tailwind CSS · FastAPI · PostgreSQL · SQLAlchemy · Groq API · Tesseract OCR
-🔗 [GitHub Repo](https://github.com/Rohidhs/legalcase-ai)
-
----
+🔗 [Live Demo](https://legalcase-ai.vercel.app) · [GitHub Repo](https://github.com/Rohidhs/legalcase-ai)
 
 ### 🤖 AI Code Review Bot
 LLM-powered GitHub pull-request reviewer with inline comments and security checks, shipped with tests, Docker, and GitHub Actions.
@@ -70,7 +68,7 @@ RAG-powered document Q&A agent that answers questions over uploaded documents wi
 
 **Tech:** LangChain · FAISS · Groq · Streamlit
 
-🔗 [Live Demo](https://huggingface.co/spaces/Rohidhs/doc-qa-agent) · [GitHub Repo](https://github.com/Rohidhs/doc-qa-agent)
+🔗 [Live Demo](https://huggingface.co/spaces/Rohidh/doc-qa-agent) · [GitHub Repo](https://github.com/Rohidhs/doc-qa-agent)
 
 ### 🛎️ ServeEasy
 AI service-booking platform connecting customers with verified technicians for home-service appointments.
@@ -78,6 +76,13 @@ AI service-booking platform connecting customers with verified technicians for h
 **Tech:** JavaScript · Express · Firebase
 
 🔗 [GitHub Repo](https://github.com/Rohidhs/ServeEasy)
+
+### 💬 WhatsApp Booking Agent *(in progress)*
+Multi-agent WhatsApp receptionist demo for Dubai salons & clinics — interactive slot booking, clash detection with alternative free times, and rescheduling backed by 5 automated tests.
+
+**Tech:** Python · FastAPI · HTML/JS
+
+🔗 [GitHub Repo](https://github.com/Rohidhs/whatsapp-booking-agent)
 
 ## 🛠️ Tech Stack
 
@@ -97,15 +102,6 @@ AI service-booking platform connecting customers with verified technicians for h
 
 **Tools & Platforms**
 <p> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/> <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/> <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/> </p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Rohidhs&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohidhs&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
 
 ---
 
