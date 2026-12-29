@@ -38,7 +38,7 @@ Based in Dubai, UAE, I'm looking to join a **product-driven engineering team** a
 
 **Bachelor of Engineering in Computer Science**
 Paavai College of Engineering | Nov 2022 – May 2026
-CGPA: **8.12**
+CGPA: **8.22**
 
 ---
 
